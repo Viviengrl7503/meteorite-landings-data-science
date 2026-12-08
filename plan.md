@@ -111,13 +111,14 @@
 
 ### Phase 2 — Développement 100 % en parallèle
 *(Conseil : utiliser des branches Git dédiées `feat/exploration-q1`, `feat/q2-q3`, `feat/q4-dashboard`.)*
-- [ ] **Membre 1 :** `explore_data` + Requête 1 (`fig1`) + Bonus dataset externe.
+- [x] **Membre 1 :** `explore_data` + Requête 1 (`fig1`) + Bonus dataset externe → `BARTH_notebook.ipynb` (branche `feat/exploration-q1`, dataset externe Natural Earth dans `archive/external/`).
 - [ ] **Membre 2 :** Requête 2 (`fig2`) + Requête 3 (`fig3`).
 - [ ] **Membre 3 :** Requête 4 (`fig4`) + Dashboard Dash (avec placeholders au départ).
 
 ### Phase 3 — Intégration & Vérification
 - [ ] Brancher `fig1`, `fig2`, `fig3`, `fig4` dans le dashboard Dash (Membre 3) et exporter la preuve HTML/PDF.
 - [ ] Assembler le notebook final `familyNameLeader_notebook.ipynb` avec `if __name__ == "__main__":` (Membre 1).
+  - [x] Bloc `__main__` créé dans `BARTH_notebook.ipynb` (load → clean → explore → Requête 1 → bonus) ; Requêtes 2, 3, 4 et dashboard en appels `TODO` commentés, à brancher après merge des branches `feat/q2-q3` et `feat/q4-dashboard`.
 - [ ] Vérifier *Restart & Run All*, tous les commentaires de fonctions et toutes les cellules Markdown.
 
 ### Phase 4 — Slides, Relecture croisée & Soutenance

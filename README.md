@@ -25,15 +25,49 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
 .
 ├── archive/
 │   ├── meteorite-landings.csv        # Raw multidimensional dataset (45,716 rows)
-│   └── meteorite-landings-clean.csv  # Cleaned dataset (31,912 rows, 0 missing values)
-├── data_cleaning.py                  # Data loading & cleaning functions
+│   ├── meteorite-landings-clean.csv  # Cleaned dataset (31,912 rows, 0 missing values)
+│   └── external/
+│       └── ne_50m_admin_0_countries.zip  # External dataset: Natural Earth countries + population (bonus)
+├── BARTH_notebook.ipynb              # Final notebook: exploration, Query 1, bonus, main block
+├── data_cleaning.py                  # Data loading & cleaning functions (imported by the notebook)
+├── requirements.txt                  # Python dependencies
 ├── plan.md                           # Balanced 3-person project plan & roadmap
 ├── Final_project.pdf                 # Project instructions & grading rubric
 ├── README.md                         # Project documentation
 └── .gitignore
 ```
 
-*(The Jupyter notebook, dashboard export, and presentation slides will be added as the project progresses.)*
+*(Queries 2–4, the dashboard export and the presentation slides are added as the project progresses.)*
+
+## How to Run
+
+```bash
+# 1. Create a virtual environment and install the dependencies
+python -m venv .venv
+.venv\Scripts\activate            # Windows  (Linux/macOS: source .venv/bin/activate)
+pip install -r requirements.txt
+
+# 2. (Optional) regenerate the cleaned CSV from the raw data
+python data_cleaning.py
+
+# 3. Open the notebook and run all cells (Restart & Run All)...
+jupyter lab BARTH_notebook.ipynb
+
+# ...or execute it end to end from the command line
+jupyter nbconvert --execute --to notebook --inplace BARTH_notebook.ipynb
+```
+
+Run the commands from the repository root: the notebook imports `load_data` / `clean_data` from `data_cleaning.py`
+and reads the data with relative paths (`archive/...`).
+
+## External Dataset (bonus)
+
+- **Natural Earth — Admin 0 – Countries, 1:50m, v5.1.1** (public domain): country polygons with population estimates (`POP_EST`, 2019).  
+  Source: https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/  
+  File: https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip
+- The file is versioned in `archive/external/` so the notebook runs offline; if it is missing, the notebook downloads it.
+- Used to assign each meteorite to a country (spatial join) and to relate discoveries to population density
+  (discovery bias: finds in Antarctica and deserts vs witnessed falls in populated countries).
 
 ## Planned Analysis & Deliverables
 1. **Data Exploration:** Summary statistics, data types, missing values, value ranges, and dataset description.
