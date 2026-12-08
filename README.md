@@ -27,6 +27,9 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
 │   ├── meteorite-landings.csv        # Raw multidimensional dataset (45,716 rows)
 │   └── meteorite-landings-clean.csv  # Cleaned dataset (31,912 rows, 0 missing values)
 ├── data_cleaning.py                  # Data loading & cleaning functions
+├── spatial_dashboard.py              # Query 4 (DBSCAN spatial clustering) + Dash dashboard & HTML export
+├── docs/
+│   └── membre3_q4_dashboard.md       # Markdown cells & slide notes for Query 4 and the dashboard
 ├── plan.md                           # Balanced 3-person project plan & roadmap
 ├── Final_project.pdf                 # Project instructions & grading rubric
 ├── README.md                         # Project documentation

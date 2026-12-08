@@ -113,7 +113,7 @@
 *(Conseil : utiliser des branches Git dédiées `feat/exploration-q1`, `feat/q2-q3`, `feat/q4-dashboard`.)*
 - [ ] **Membre 1 :** `explore_data` + Requête 1 (`fig1`) + Bonus dataset externe.
 - [ ] **Membre 2 :** Requête 2 (`fig2`) + Requête 3 (`fig3`).
-- [ ] **Membre 3 :** Requête 4 (`fig4`) + Dashboard Dash (avec placeholders au départ).
+- [x] **Membre 3 :** Requête 4 (`fig4`) + Dashboard Dash (avec placeholders au départ) → `spatial_dashboard.py`, textes dans `docs/membre3_q4_dashboard.md`.
 
 ### Phase 3 — Intégration & Vérification
 - [ ] Brancher `fig1`, `fig2`, `fig3`, `fig4` dans le dashboard Dash (Membre 3) et exporter la preuve HTML/PDF.
