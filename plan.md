@@ -25,9 +25,9 @@
 
 | Rôle | Membre | Périmètre principal | Points couverts |
 | :--- | :--- | :--- | :--- |
-| **Membre 1 (Leader)** | *À compléter* | Exploration, Requête 1 (Grouping), Dataset externe (bonus), Intégration `__main__`, GitHub & DVLC | `2 + 1 + 1 (+ 1 bonus) = 4 à 5 pts` |
-| **Membre 2** | *À compléter* | Requête 2 (Frequent Pattern Mining / ML), Requête 3 (Temporel & Forecasting) | `2 + 2 = 4 pts` |
-| **Membre 3** | *À compléter* | Requête 4 (Spatial & Clustering), Dashboard interactif (Dash) + preuve HTML/PDF | `2 + 2 = 4 pts` |
+| **Membre 1 (Leader)** | **Daiki4529** | Exploration, Requête 1 (Grouping), Dataset externe (bonus), Intégration `__main__`, GitHub & DVLC | `2 + 1 + 1 (+ 1 bonus) = 4 à 5 pts` |
+| **Membre 2** | **Viviengrl7503** | Requête 2 (Frequent Pattern Mining / ML), Requête 3 (Temporel & Forecasting) | `2 + 2 = 4 pts` |
+| **Membre 3** | **axel12334556** | Requête 4 (Spatial & Clustering), Dashboard interactif (Dash) + preuve HTML/PDF | `2 + 2 = 4 pts` |
 | **Commun (Tous)** | *Les 3* | Slides, relecture croisée, maîtrise complète du notebook, soutenance 5 min + démo + Q&A | `8 pts` |
 
 ---
@@ -40,7 +40,7 @@
 
 ## Détail des responsabilités par personne
 
-### Membre 1 — Chef d'équipe (Leader) : Exploration, Requête 1, Bonus & Intégration
+### Membre 1 — Daiki4529 (Chef d'équipe / Leader) : Exploration, Requête 1, Bonus & Intégration
 - **Validation & Organisation :**
   - Faire valider le dataset `meteorite-landings.csv` par l'enseignant.
   - Maintenir le dépôt GitHub (`README.md` informatif, revue/merge des branches).
@@ -59,7 +59,7 @@
 
 ---
 
-### Membre 2 — Fouille de motifs (Requête 2) & Analyse temporelle (Requête 3)
+### Membre 2 — Viviengrl7503 : Fouille de motifs (Requête 2) & Analyse temporelle (Requête 3)
 - **Requête 2 — Frequent Pattern Mining / ML (`[2 pts]`) :**
   - Implémenter une fonction de fouille de motifs fréquents (ex. Apriori / FP-Growth sur des attributs discrétisés : catégorie de classe, tranche de masse, époque, hémisphère, statut `Fell`/`Found`) ou une technique vue dans d'autres cours (text mining sur les classes, classification, etc.).
   - Retourner une figure Plotly (`fig2`) des résultats (ex. règles d'association par support/confiance/lift) et rédiger la cellule **Markdown** explicative complète.
@@ -71,7 +71,7 @@
 
 ---
 
-### Membre 3 — Analyse spatiale (Requête 4) & Dashboard interactif
+### Membre 3 — axel12334556 : Analyse spatiale (Requête 4) & Dashboard interactif
 - **Requête 4 — Dimension spatiale & Clustering spatial (`[2 pts]`) :**
   - Appliquer un algorithme de **clustering spatial** vu en cours sur `(reclat, reclong)` (ex. DBSCAN avec métrique haversine ou K-Means géographique) pour identifier les grands foyers de chutes/découvertes (Antarctique, Sahara, Oman, États-Unis, etc.).
   - Retourner une carte interactive Plotly (`fig4`) présentant les clusters et rédiger la cellule **Markdown** explicative complète.
@@ -106,7 +106,7 @@
 ### Phase 1 — Initialisation (quasi terminée)
 - [x] Créer le dépôt GitHub public et le `README.md`.
 - [x] Nettoyer les données (`data_cleaning.py` → `archive/meteorite-landings-clean.csv`).
-- [ ] Compléter les noms des 3 membres dans `README.md` et `plan.md`.
+- [x] Compléter les noms des 3 membres dans `README.md` et `plan.md`.
 - [ ] Faire valider le dataset par l'enseignant.
 
 ### Phase 2 — Développement 100 % en parallèle

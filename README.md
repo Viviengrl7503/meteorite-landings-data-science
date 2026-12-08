@@ -15,9 +15,9 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
   - **Analytical:** Meteorite classification, mass, fall status (`recclass`, `mass`, `fall`, `nametype`)
 
 ## Team Members
-- *(Team Leader)* To be completed
-- *(Member)* To be completed
-- *(Member)* To be completed
+- **Daiki4529** *(Team Leader — Membre 1)*
+- **Viviengrl7503** *(Member — Membre 2)*
+- **axel12334556** *(Member — Membre 3)*
 
 ## Repository Structure
 
