@@ -1,0 +1,26 @@
+# Core data manipulation
+pandas>=2.2
+numpy>=1.26
+
+# Interactive figures (returned by every query and reused by the Dash dashboard)
+plotly>=5.20
+
+# External dataset bonus: spatial join with Natural Earth country borders
+geopandas>=1.0
+shapely>=2.0
+pyogrio>=0.7
+pyproj>=3.6
+
+# Statistics (Spearman correlation in the bonus)
+scipy>=1.11
+
+# Notebook execution (jupyter nbconvert --execute) and DataFrame styling
+jupyter>=1.0
+ipykernel>=6.29
+nbformat>=5.9
+nbconvert>=7.0
+jinja2>=3.1
+
+# Tested with: pandas 3.1.2, numpy 2.5.5, plotly 7.2.0, geopandas 1.2.1, shapely 2.2.0, pyogrio 0.13.0,
+# pyproj 3.8.0, scipy 1.18.1, nbconvert 7.17.2 (Python 3.13).
+# Members 2 and 3 add their own dependencies (e.g. mlxtend, scikit-learn, dash) on their branches.
