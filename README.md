@@ -28,8 +28,14 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
 │   ├── meteorite-landings-clean.csv  # Cleaned dataset (31,912 rows, 0 missing values)
 │   └── external/
 │       └── ne_50m_admin_0_countries.zip  # External dataset: Natural Earth countries + population (bonus)
-├── BARTH_notebook.ipynb              # Final notebook: exploration, Query 1, bonus, main block
+├── BARTH_notebook.ipynb              # Final integrated notebook: Exploration, Queries 1–4, Bonus, Dash Dashboard & __main__
+├── BARTH_dashboard.html              # Standalone interactive HTML proof of the dashboard (4 queries)
 ├── data_cleaning.py                  # Data loading & cleaning functions (imported by the notebook)
+├── member2_q2_q3.py                  # Query 2 (FP-Growth) & Query 3 (Temporal Forecasting)
+├── member2_q2_q3.ipynb               # Member 2 standalone notebook
+├── spatial_dashboard.py              # Query 4 (DBSCAN spatial clustering) + Dash dashboard & HTML export
+├── docs/
+│   └── membre3_q4_dashboard.md       # Markdown cells & slide notes for Query 4 and the dashboard
 ├── requirements.txt                  # Python dependencies
 ├── plan.md                           # Balanced 3-person project plan & roadmap
 ├── Final_project.pdf                 # Project instructions & grading rubric
