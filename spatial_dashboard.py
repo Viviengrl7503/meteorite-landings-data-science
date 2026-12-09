@@ -18,9 +18,9 @@ EARTH_RADIUS_KM = 6371.0088
 
 # Default team information displayed on the dashboard
 TEAM_MEMBERS = [
-    "Daiki4529 (Team Leader)",
-    "Viviengrl7503",
-    "axel12334556",
+    "Jonas Barth (Team Leader)",
+    "Vivien Gruel",
+    "Axel Bonneau",
 ]
 DATASET_NAME = "NASA Meteorite Landings"
 

@@ -112,14 +112,13 @@
 ### Phase 2 — Développement 100 % en parallèle
 *(Conseil : utiliser des branches Git dédiées `feat/exploration-q1`, `feat/q2-q3`, `feat/q4-dashboard`.)*
 - [x] **Membre 1 :** `explore_data` + Requête 1 (`fig1`) + Bonus dataset externe → `BARTH_notebook.ipynb` (branche `feat/exploration-q1`, dataset externe Natural Earth dans `archive/external/`).
-- [ ] **Membre 2 :** Requête 2 (`fig2`) + Requête 3 (`fig3`).
-- [x] **Membre 3 :** Requête 4 (`fig4`) + Dashboard Dash (avec placeholders au départ) → `spatial_dashboard.py`, textes dans `docs/membre3_q4_dashboard.md`.
+- [x] **Membre 2 :** Requête 2 (`fig2`) + Requête 3 (`fig3`) → `member2_q2_q3.py`, `member2_q2_q3.ipynb` (branche `feat/q2-q3`).
+- [x] **Membre 3 :** Requête 4 (`fig4`) + Dashboard Dash → `spatial_dashboard.py`, textes dans `docs/membre3_q4_dashboard.md` (branche `feat/q4-dashboard`).
 
 ### Phase 3 — Intégration & Vérification
-- [ ] Brancher `fig1`, `fig2`, `fig3`, `fig4` dans le dashboard Dash (Membre 3) et exporter la preuve HTML/PDF.
-- [ ] Assembler le notebook final `familyNameLeader_notebook.ipynb` avec `if __name__ == "__main__":` (Membre 1).
-  - [x] Bloc `__main__` créé dans `BARTH_notebook.ipynb` (load → clean → explore → Requête 1 → bonus) ; Requêtes 2, 3, 4 et dashboard en appels `TODO` commentés, à brancher après merge des branches `feat/q2-q3` et `feat/q4-dashboard`.
-- [ ] Vérifier *Restart & Run All*, tous les commentaires de fonctions et toutes les cellules Markdown.
+- [x] Brancher `fig1`, `fig2`, `fig3`, `fig4` dans le dashboard Dash (`create_dashboard`) et exporter la preuve HTML interactive (`BARTH_dashboard.html`).
+- [x] Assembler le notebook final `BARTH_notebook.ipynb` avec `if __name__ == "__main__":` (load → clean → explore → Q1 → bonus → Q2 → Q3 → Q4 → dashboard).
+- [x] Vérifier *Restart & Run All* (`nbconvert --execute`, exit code 0), tous les commentaires de fonctions (`# Input / # Output`) et toutes les cellules Markdown.
 
 ### Phase 4 — Slides, Relecture croisée & Soutenance
 - [ ] Finaliser `familyNameLeader_slides.pdf` (5 minutes pile).

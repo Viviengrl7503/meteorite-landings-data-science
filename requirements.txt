@@ -11,8 +11,13 @@ shapely>=2.0
 pyogrio>=0.7
 pyproj>=3.6
 
-# Statistics (Spearman correlation in the bonus)
+# Statistics (Spearman correlation in the bonus) & Machine Learning / Pattern Mining (Queries 2-4)
 scipy>=1.11
+mlxtend>=0.23
+scikit-learn>=1.4
+
+# Interactive dashboard (Member 3)
+dash>=2.14
 
 # Notebook execution (jupyter nbconvert --execute) and DataFrame styling
 jupyter>=1.0
@@ -20,7 +25,3 @@ ipykernel>=6.29
 nbformat>=5.9
 nbconvert>=7.0
 jinja2>=3.1
-
-# Tested with: pandas 3.1.2, numpy 2.5.5, plotly 7.2.0, geopandas 1.2.1, shapely 2.2.0, pyogrio 0.13.0,
-# pyproj 3.8.0, scipy 1.18.1, nbconvert 7.17.2 (Python 3.13).
-# Members 2 and 3 add their own dependencies (e.g. mlxtend, scikit-learn, dash) on their branches.

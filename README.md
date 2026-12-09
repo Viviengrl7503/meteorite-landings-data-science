@@ -15,9 +15,9 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
   - **Analytical:** Meteorite classification, mass, fall status (`recclass`, `mass`, `fall`, `nametype`)
 
 ## Team Members
-- **Daiki4529** *(Team Leader — Membre 1)*
-- **Viviengrl7503** *(Member — Membre 2)*
-- **axel12334556** *(Member — Membre 3)*
+- **Jonas Barth** (`Daiki4529`) *(Team Leader — Member 1)*
+- **Vivien Gruel** (`Viviengrl7503`) *(Member 2)*
+- **Axel Bonneau** (`axel12334556`) *(Member 3)*
 
 ## Repository Structure
 
@@ -43,7 +43,7 @@ This project applies the **Knowledge Discovery in Databases (KDD)** process to a
 └── .gitignore
 ```
 
-*(Queries 2–4, the dashboard export and the presentation slides are added as the project progresses.)*
+*(All four queries, the external dataset bonus, the integrated notebook `BARTH_notebook.ipynb`, and the standalone interactive dashboard proof `BARTH_dashboard.html` are complete and verified.)*
 
 ## How to Run
 
